@@ -1,0 +1,14 @@
+h2{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.float-image {
+  float: right;        /* Puts the image on the left; use 'right' for the other side */
+  width: 150px;       /* Set an appropriate size */
+  margin-right: 15px; /* Adds breathing room so text doesn't touch the image */
+  margin-bottom: 10px;
+}

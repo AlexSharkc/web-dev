@@ -1,0 +1,14 @@
+body{background-color: #9932cc}
+h1{
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+a{
+    color: #fff;
+}

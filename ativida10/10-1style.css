@@ -1,0 +1,15 @@
+header{
+    position:relative;
+    height:5em;
+    text-align:center;
+    background-color: #8a6743;
+}
+body{
+    background-color: burlywood;
+}
+footer{
+    position:relative;
+    height:3em;
+    text-align:center;
+    background-color: #8a6743;
+}

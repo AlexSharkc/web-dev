@@ -1,0 +1,25 @@
+h2 {
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    color: gold;
+
+    a {color: gold}
+}
+
+p {font-family: Arial, Helvetica, sans-serif;}
+
+ul {font-family: Arial, Helvetica, sans-serif;}
+
+a{color: lightblue;}
+
+/*horizontal divs*/
+
+div#container1{
+    display: flex;
+    gap: 20px
+}
+
+div.card{
+    border: 2px solid #000;
+    background-color: #585;
+    padding: 10px;
+}

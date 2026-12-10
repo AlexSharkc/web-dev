@@ -1,0 +1,20 @@
+body{background-color: #000;}
+
+h1{color: #00008b;}
+
+div{
+    border: 2px solid #f00;
+    color: #fff;
+    margin: 20px 0px
+}
+div.branco{
+    padding: 10px;
+    border-color: #fff;
+}
+div.ponts{
+    margin: 10px;
+    border-style: dotted;
+}
+div.eduardo{
+    border: 5px dashed yellow;
+}
